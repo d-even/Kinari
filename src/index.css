@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-cream font-sans text-base text-ink antialiased;
+    line-height: 1.65;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif text-maroon;
+    line-height: 1.15;
+  }
+  h1 em, h2 em, h3 em {
+    @apply italic font-medium;
+  }
+  ::selection {
+    background: #f1e2c2;
+    color: #3b211c;
+  }
+  :focus-visible {
+    outline: 3px solid #842a22;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-site px-4 sm:px-6 lg:px-8;
+  }
+  .section {
+    @apply py-16 md:py-24;
+  }
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-7 py-3 text-base font-medium transition-colors duration-200;
+  }
+  .btn-primary {
+    @apply btn bg-maroon text-white hover:bg-maroon-dark;
+  }
+  .btn-outline {
+    @apply btn border border-maroon/60 bg-transparent text-maroon hover:border-maroon hover:bg-maroon hover:text-white;
+  }
+  .btn-light {
+    @apply btn border border-gold bg-white text-maroon hover:bg-cream-soft;
+  }
+  .icon-btn {
+    @apply inline-flex h-12 w-12 items-center justify-center rounded-full text-maroon transition-colors hover:bg-cream-soft;
+  }
+  .eyebrow {
+    @apply flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-gold-text;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply h-px w-8 bg-gold;
+  }
+  .lift {
+    @apply transition duration-300 ease-out hover:-translate-y-1.5 hover:shadow-lift motion-reduce:hover:translate-y-0;
+  }
+  .zoom-img {
+    @apply transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:group-hover:scale-100;
+  }
+  .field {
+    @apply block min-h-[48px] w-full rounded-2xl border border-gold/70 bg-white px-4 py-3 text-base text-ink placeholder:text-ink-muted/70 transition-colors focus:border-maroon focus:outline-none focus:ring-2 focus:ring-maroon/30;
+  }
+}
+
+@layer base {
+  input[type='search']::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+  }
+}

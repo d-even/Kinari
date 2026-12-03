@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Illustrated skyline of Indian monuments">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ecd7ae" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e5c992" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#fade)" stroke="#d8b979" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Qutub Minar -->
+    <path d="M44 236 L52 52 L68 52 L76 236 Z"/>
+    <path d="M50 52 h20 l-3 -10 h-14 z M55 42 h10 v-10 q-5 -8 -10 0 z"/>
+    <path d="M47 180 h26 M49 130 h22 M51 88 h18" fill="none"/>
+    <!-- Hawa Mahal -->
+    <path d="M110 236 V150 H130 V122 H150 V96 H170 V74 H230 V96 H250 V122 H270 V150 H290 V236 Z"/>
+    <path d="M178 74 q6 -16 12 0 M196 74 q6 -16 12 0 M214 74 q6 -16 12 0 M154 96 q6 -14 12 0 M234 96 q6 -14 12 0 M134 122 q6 -12 12 0 M254 122 q6 -12 12 0 M114 150 q6 -12 12 0 M274 150 q6 -12 12 0" />
+    <g fill="#fcf1e0">
+      <path d="M120 210 v-22 q6 -10 12 0 v22 z M144 210 v-22 q6 -10 12 0 v22 z M168 210 v-22 q6 -10 12 0 v22 z M192 210 v-22 q8 -12 16 0 v22 z M220 210 v-22 q6 -10 12 0 v22 z M244 210 v-22 q6 -10 12 0 v22 z M268 210 v-22 q6 -10 12 0 v22 z"/>
+      <path d="M140 172 v-16 q5 -8 10 0 v16 z M162 172 v-16 q5 -8 10 0 v16 z M184 172 v-16 q5 -8 10 0 v16 z M206 172 v-16 q5 -8 10 0 v16 z M228 172 v-16 q5 -8 10 0 v16 z M250 172 v-16 q5 -8 10 0 v16 z"/>
+      <path d="M160 140 v-14 q5 -8 10 0 v14 z M184 140 v-14 q5 -8 10 0 v14 z M206 140 v-14 q5 -8 10 0 v14 z M230 140 v-14 q5 -8 10 0 v14 z"/>
+      <path d="M180 112 v-14 q5 -8 10 0 v14 z M210 112 v-14 q5 -8 10 0 v14 z"/>
+    </g>
+    <!-- Temple shikhara -->
+    <path d="M330 236 V168 H342 Q346 96 378 52 Q410 96 414 168 H426 V236 Z"/>
+    <path d="M370 52 h16 l-3 -8 h-10 z M378 44 v-14 M372 30 h12" />
+    <path d="M346 150 h64 M352 120 h52 M360 92 h36 M368 70 h20" fill="none"/>
+    <path d="M364 236 v-30 q14 -20 28 0 v30 z" fill="#fcf1e0"/>
+    <!-- Palm -->
+    <path d="M474 236 q4 -50 -2 -96" fill="none" stroke-width="3"/>
+    <path d="M472 140 q-26 -6 -40 10 q22 -4 40 -10 q-14 -22 -36 -20 q20 6 36 20 q4 -26 26 -34 q-10 20 -26 34 q28 -8 42 6 q-22 -2 -42 -6" fill="none"/>
+    <!-- Taj Mahal -->
+    <path d="M540 236 V214 H900 V236 Z"/>
+    <path d="M558 214 V92 H570 V214 Z M556 92 h16 q-8 -18 -16 0 z M555 130 h18 M555 170 h18"/>
+    <path d="M870 214 V92 H882 V214 Z M868 92 h16 q-8 -18 -16 0 z M867 130 h18 M867 170 h18"/>
+    <path d="M610 214 V128 H830 V214 Z"/>
+    <path d="M640 128 V112 q12 -22 24 0 V128 Z M776 128 V112 q12 -22 24 0 V128 Z"/>
+    <path d="M672 128 C 650 96, 686 66, 720 40 C 754 66, 790 96, 768 128 Z"/>
+    <path d="M720 40 V18 M714 26 h12" fill="none"/>
+    <path d="M700 214 V162 q20 -34 40 0 V214 Z" fill="#fcf1e0"/>
+    <path d="M630 206 v-26 q10 -16 20 0 v26 z M790 206 v-26 q10 -16 20 0 v26 z M630 166 v-18 q10 -12 20 0 v18 z M790 166 v-18 q10 -12 20 0 v18 z" fill="#fcf1e0"/>
+    <!-- India Gate -->
+    <path d="M944 236 V100 H1044 V236 Z"/>
+    <path d="M938 100 h112 v-12 h-112 z M960 88 v-14 h68 v14 M974 74 v-10 h40 v10" />
+    <path d="M974 236 V160 q20 -36 40 0 V236 Z" fill="#fcf1e0"/>
+    <path d="M944 140 h100" fill="none"/>
+    <!-- Charminar -->
+    <path d="M1096 236 V132 H1204 V236 Z"/>
+    <path d="M1086 236 V70 H1100 V236 Z M1200 236 V70 H1214 V236 Z"/>
+    <path d="M1084 70 h18 q-9 -22 -18 0 z M1198 70 h18 q-9 -22 -18 0 z M1084 110 h18 M1198 110 h18 M1084 150 h18 M1198 150 h18"/>
+    <path d="M1100 132 h100 v-10 h-100 z" />
+    <path d="M1124 236 V186 q26 -46 52 0 V236 Z" fill="#fcf1e0"/>
+    <path d="M1112 156 v-10 q6 -8 12 0 v10 z M1144 156 v-10 q6 -8 12 0 v10 z M1176 156 v-10 q6 -8 12 0 v10 z" fill="#fcf1e0"/>
+    <!-- Gateway of India -->
+    <path d="M1256 236 V112 H1394 V236 Z"/>
+    <path d="M1252 112 h146 v-10 h-146 z"/>
+    <path d="M1258 102 V80 h14 V102 M1378 102 V80 h14 V102 M1300 102 V86 h14 V102 M1336 102 V86 h14 V102"/>
+    <path d="M1256 80 h18 q-9 -16 -18 0 z M1376 80 h18 q-9 -16 -18 0 z M1298 86 h18 q-9 -14 -18 0 z M1334 86 h18 q-9 -14 -18 0 z"/>
+    <path d="M1300 236 V164 q25 -44 50 0 V236 Z" fill="#fcf1e0"/>
+    <path d="M1268 200 v-22 q8 -12 16 0 v22 z M1366 200 v-22 q8 -12 16 0 v22 z" fill="#fcf1e0"/>
+  </g>
+  <g fill="none" stroke="#d8b979" stroke-width="1.2" stroke-linecap="round">
+    <path d="M600 54 q6 -6 12 0 q6 -6 12 0 M640 40 q5 -5 10 0 q5 -5 10 0 M1000 40 q6 -6 12 0 q6 -6 12 0"/>
+  </g>
+  <path d="M0 236 H1440" stroke="#d8b979" stroke-width="2"/>
+  <rect x="0" y="236" width="1440" height="4" fill="#e5c992"/>
+</svg>
